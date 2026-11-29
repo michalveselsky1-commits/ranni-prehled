@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29T17:02:04.544459+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/7254962a586a0/large.jpg",
+      "title": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
+      "summary": "\"Great games get buried all the time\". From the minute that the Switch 2 was officially revealed, a game like Mouse Work felt like a no-brainer. This is a Mouse Mode-focused minigame adventure, where you'll have to flip the Joy-Con 2 on its side and help a bunch of little mice make some hard-earned cheddar. The game wa",
+      "link": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-11-29T13:00:00+00:00",
+      "score": 27.24135107923611
+    },
+    {
+      "image": null,
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-11-28T17:46:47+00:00",
+      "score": 20.436281634791666
+    },
+    {
+      "image": null,
+      "title": "4 big things we're watching in the stock market in the week ahead",
+      "summary": "Stocks will look to build on Friday's momentum as they enter the final month of 2026.",
+      "link": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-11-29T15:49:19+00:00",
+      "score": 24.946837190347225
+    },
+    {
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/MTRhMmQ1NTkwNzJkYmZlNDUMc3WEIslcRBXJwJmzzYi-afmLNXDuuY7kz72JnW5efls4oLi0pEeKxgAPfQCIHBHKSaw2BJiDxiAeJ8TyzBLQxlRFwWq4l-coP81U8xV1nmnEJn7i-g8YBRgLIzJHYjDxgGtcJbVmajmXTsNgUf3QMOAnH0oVzozmzu-Ukn-f.JPG?width=360",
+      "title": "Netanjahu a Eisenkot se na vládě národní jednoty neshodli, píše ToI",
+      "summary": "Nedělní jednání izraelského premiéra Benjamina Netanjahua a Gadiho Eisenkota o případném vytvoření vlády národní jednoty patrně zkrachovalo, píše server The Times of Israel (ToI). Někteří členové Netanjahuovy strany Likud začali po schůzce na Eisenkota slovně útočit a obviňovat ho, že o vládu národní jednoty nemá zájem",
+      "link": "https://ct24.ceskatelevize.cz/clanek/svet/netanjahu-a-eisenkot-se-na-vlade-narodni-jednoty-neshodli-pise-toi-380055",
+      "source": "ČT24",
+      "category": "Česko a svět",
+      "published": "2026-11-29T16:01:06+00:00",
+      "score": 11.995934412569444
+    },
+    {
+      "image": "https://images.nintendolife.com/30dda5634c006/large.jpg",
+      "title": "Opinion: Zelda: Ocarina Of Time Is Still Nintendo's Best Credits Sequence",
+      "summary": "Credit where credit's due. Editor's note: It really should go without saying...so we're not going to say it. Common sense is your friend, as always. Like many people, I replayed the N64 Ocarina of Time before diving into the Switch 2 remake . This is a game that I have played from start to finish perhaps more than any ",
+      "link": "https://www.nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-11-28T16:00:00+00:00",
+      "score": 25.99135107923611
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 177
+}
