@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T20:58:42.183860+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://assetsio.gnwcdn.com/GTA6_5nov-(21).jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
+      "summary": "Grand Theft Auto 6 officially released for PlayStation 5 and Xbox Series X/S on 19th November. Just nine days later, one dedicated Xbox player has managed to unlock all 55 in-game achievements, also becoming the first person to earn GTA 6's Mythic Achievement. Read more",
+      "link": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
+      "source": "Eurogamer",
+      "category": "Gaming",
+      "published": "2026-11-30T13:55:00+00:00",
+      "score": 30.484570565277778
+    },
+    {
+      "image": null,
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplie",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-11-30T19:14:07+00:00",
+      "score": 25.814223343055556
+    },
+    {
+      "image": null,
+      "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "link": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-11-30T19:25:53+00:00",
+      "score": 20.863251120833333
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-11-30T19:37:09+00:00",
+      "score": 11.910195565277778
+    },
+    {
+      "image": "https://images.nintendolife.com/898e53bece0e6/large.jpg",
+      "title": "Guide: Here Are The Best 24 Games To Check Out In Nintendo's 'Cyber Deals' eShop Sale (Europe)",
+      "summary": "Yep, another one. Now, we know what you're thinking. Hold on, didn't Nintendo just have a sale on the European eShop? Yes, that is correct. But that was the Black Friday savings, and now it's time for Cyber Monday. Ever one to dish out discounts like they're nothing, Nintendo has started another sale in Europe. The ' C",
+      "link": "https://www.nintendolife.com/guides/here-are-the-best-24-games-to-check-out-in-nintendos-cyber-deals-eshop-sale-europe",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-11-30T18:45:00+00:00",
+      "score": 27.69290389861111
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 189
+}
