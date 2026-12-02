@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T05:02:43.598963+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/3df3b44606687/large.jpg",
+      "title": "Poll: So, Will You Be Getting Kirby And The World Beyond For Switch 2?",
+      "summary": "Go on, tell us. Nintendo has this week announced Kirby and the World Beyond will be launching for the Switch 2 on 4th March 2027 . Of course, the release date is one thing, but the major talking point has been the discovery that the physical version will actually be distributed around the globe as a Game-Key Card . Thi",
+      "link": "https://www.nintendolife.com/news/2026/12/poll-so-will-you-be-getting-kirby-and-the-world-beyond-for-switch-2",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-02T01:30:00+00:00",
+      "score": 31.363638960902776
+    },
+    {
+      "image": null,
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national secu",
+      "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-01T22:53:54+00:00",
+      "score": 24.71322229423611
+    },
+    {
+      "image": null,
+      "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+      "summary": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
+      "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-01T13:19:09+00:00",
+      "score": 21.318430627569445
+    },
+    {
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/MzM2NTZhMWU1M2RhY2IyNOnGlfBdWTrux5lRqL6ujccOuEzOaGWOrnJ52MBOWvitc2J02-tX5BFCRfJHfaJ7HB0UIfMYS5zt-hEA5TqBSGMgVKf0-efvgFwVTlj-p2nmvwZd7WxQ-jwFO4Xsj_zmsyau7c2QuKi2VChABhBeu3wtLCWC6a1wLPr3dRIAIA5A.JPG?width=360",
+      "title": "Poslanci budou schvalovat reformu penzí i státní rozpočet",
+      "summary": "Poslance čeká na středeční schůzi závěrečné kolo projednávání penzijní novely. Ta obsahuje třeba rozšíření věkových valorizací důchodů a jednorázovým příspěvkem v příštím roce. Schvalovat budou i návrh státního rozpočtu na příští rok se schodkem 386 miliard korun. Po státním rozpočtu mají poslanci projednat také rozpoč",
+      "link": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-budou-schvalovat-reformu-penzi-i-statni-rozpocet-380135",
+      "source": "ČT24",
+      "category": "Česko a svět",
+      "published": "2026-12-02T02:47:04+00:00",
+      "score": 11.68475007201389
+    },
+    {
+      "image": "https://images.nintendolife.com/13aac0ea20f8d/large.jpg",
+      "title": "Kirby 'Star-Crossed World' DLC Has Been Added To Nintendo Music",
+      "summary": "57 tracks to peruse. Man, we're getting all the Kirby news today, huh? Has Nintendo christened 1st December as Kirby Day and no one told us? Huh? Well, in addition to the release date for Kirby and the World Beyond (and confirmation that it will be a Game-Key Card ) plus a new pair of Kirby-themed Joy-Con for Switch 2,",
+      "link": "https://www.nintendolife.com/news/2026/12/kirby-star-crossed-world-dlc-has-been-added-to-nintendo-music",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-01T17:00:00+00:00",
+      "score": 29.238638960902776
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 198
+}
