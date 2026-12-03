@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T09:44:47.294969+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/0f817aa625bb7/large.jpg",
+      "title": "Video: Rayman Legends: Retold Side-By-Side Graphics Comparison (Switch 2, PS5, Xbox)",
+      "summary": "Take a look. Rayman returns this week in Rayman Legends Retold and this includes the game's arrival on Switch 2 as well as exclusive outfits for each platform. If you are wondering how the Nintendo version compares to other releases, YouTube channel 'ElAnalistDeBits' has now released a side-by-side graphics comparison ",
+      "link": "https://www.nintendolife.com/news/2026/12/video-rayman-legends-retold-side-by-side-graphics-comparison-switch-2-ps5-xbox",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-03T00:55:00+00:00",
+      "score": 38.042548960486116
+    },
+    {
+      "image": null,
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-12-03T02:10:36+00:00",
+      "score": 24.357548960486113
+    },
+    {
+      "image": null,
+      "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+      "summary": "The \"Mad Money\" host analyzed Berkshire Hathaway's equity portfolio in the wake of Warren Buffett's death.",
+      "link": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-02T23:34:08+00:00",
+      "score": 22.705604516041667
+    },
+    {
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/OWYxM2ZkYWY4YjU3Y2RiNs86yUbkG6n5DQ8sZJu4ZJyy6GBSaFjRqC8HJJLrMw0ZmNvV7dZ3nKhm-Sc_GVYtnzu4SlXY_rHgGTAfcHzKiHtKp-P0uvQZoRX3j8sOkyOI_l3h07RnSwaLEjRa82yUkUDCa2IGY3Fz5oK2aZkRGGAyqON5PlJxTG-4_fqjXlcH.JPG?width=360",
+      "title": "El Niňo je nejsilnější od začátku měření, dopady budou i příští rok, varují experti",
+      "summary": "Současný jev El Niňo je nejsilnější od začátku moderního měření v roce 1950. Vrcholit bude nejspíš v prosinci a lednu, jeho dopady na teploty, srážky a mořské ekosystémy však budou pokračovat i v průběhu roku 2027. Ve čtvrtek na to podle agentury AFP upozornila Světová meteorologická organizace (WMO), která zároveň vyz",
+      "link": "https://ct24.ceskatelevize.cz/clanek/veda/el-nino-je-nejsilnejsi-od-zacatku-mereni-dopady-budou-i-pristi-rok-varuji-experti-380169",
+      "source": "ČT24",
+      "category": "Česko a svět",
+      "published": "2026-12-03T08:37:38+00:00",
+      "score": 11.970187849375
+    },
+    {
+      "image": "https://images.nintendolife.com/7ca739b8a5a8f/large.jpg",
+      "title": "Round Up: The Reviews Are In For Monster Hunter Wilds' Switch 2 Port",
+      "summary": "Here's what the critics think. December is a very busy month for gaming, and apart from Rayman 's return, Capcom's port of Monster Hunter Wilds arrives on the Switch 2 this week. Our review is now live, and we think Nintendo's hybrid platform is a great way to experience this new entry in the series. And just like Rise",
+      "link": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-monster-hunter-wilds-switch-2-port",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-03T03:05:00+00:00",
+      "score": 30.58421562715278
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 204
+}
