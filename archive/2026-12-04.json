@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T16:42:20.835126+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/92e2dbe984b43/large.jpg",
+      "title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
+      "summary": "A true gentleman keeps his lips sealed, apparently. With mere days to go before Professor Layton and The New World of Steam finally arrives on Switch and Switch 2, Level-5 has shared its updated guidelines on what we all are and are not allowed to talk about once the game goes live. By the looks of it, you won't be abl",
+      "link": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-04T15:30:00+00:00",
+      "score": 31.94855311625
+    },
+    {
+      "image": null,
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-12-03T22:22:38+00:00",
+      "score": 21.667858671805554
+    },
+    {
+      "image": null,
+      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+      "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-04T13:57:27+00:00",
+      "score": 23.56292811625
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "summary": "Officials say there is \"no threat\" after the incident at a nuclear research and development facility.",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-04T15:41:38+00:00",
+      "score": 11.997025338472222
+    },
+    {
+      "image": "https://images.nintendolife.com/27a3a61d25a0d/large.jpg",
+      "title": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
+      "summary": "It ain't looking good, folks. Nintendo's confirmation that Kirby and the World Beyond is going to be a Game-Key Card went down like a lead balloon this week. It seems, however, that the company might be leaning further toward the controversial format even more in the future, confirming in a recent statement that it det",
+      "link": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-04T14:45:00+00:00",
+      "score": 31.76105311625
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 201
+}
