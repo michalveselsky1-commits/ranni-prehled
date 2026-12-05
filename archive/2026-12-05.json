@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T17:08:04.806176+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/92e2dbe984b43/large.jpg",
+      "title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
+      "summary": "A true gentleman keeps his lips sealed, apparently. With mere days to go before Professor Layton and The New World of Steam finally arrives on Switch and Switch 2, Level-5 has shared its updated guidelines on what we all are and are not allowed to talk about once the game goes live. By the looks of it, you won't be abl",
+      "link": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-04T15:30:00+00:00",
+      "score": 25.841332904444442
+    },
+    {
+      "image": null,
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-05T15:00:00+00:00",
+      "score": 21.716332904444442
+    },
+    {
+      "image": null,
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+      "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-05T15:23:35+00:00",
+      "score": 20.814596793333333
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-05T15:55:50+00:00",
+      "score": 11.948971793333333
+    },
+    {
+      "image": "https://images.nintendolife.com/27a3a61d25a0d/large.jpg",
+      "title": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
+      "summary": "It ain't looking good, folks. Nintendo's confirmation that Kirby and the World Beyond is going to be a Game-Key Card went down like a lead balloon this week. It seems, however, that the company might be leaning further toward the controversial format even more in the future, confirming in a recent statement that it det",
+      "link": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-04T14:45:00+00:00",
+      "score": 25.653832904444442
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 203
+}
