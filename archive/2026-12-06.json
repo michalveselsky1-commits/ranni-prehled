@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T17:11:05.419291+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/53d8ea95f5e2f/large.jpg",
+      "title": "Resident Evil Veronica Teased For The Game Awards",
+      "summary": "Take a trip to Rockfort Island. The Game Awards is almost here, and in the leadup to the annual show, there have been multiple teasers about what to expect. Read the full article on nintendolife.com",
+      "link": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-06T06:00:00+00:00",
+      "score": 25.45379032701389
+    },
+    {
+      "image": null,
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-12-05T20:22:40+00:00",
+      "score": 21.048234771458333
+    },
+    {
+      "image": null,
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+      "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-06T14:19:33+00:00",
+      "score": 28.53524866034722
+    },
+    {
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/ODU5ZDg4MmJiY2ExN2VhM1_11XzPx_t96uX4ZwQh2ARbl2NeREQ956kC9P3vwGhA1HSsXAGWpNSWXmTHmrOUHsKxWqAHBC3q3hDZ6BsZtx0frxrF2MC8gsXjtkNYr_fPYRVTIHooGUwOHfej44zljCqc2FgzMq3vsPY9zjpl-nF5_ivchhgbyeDAkSAA2Kfn.jpg?width=360",
+      "title": "Centra duševního zdraví pomáhají dekádu. Resort vyhlásil dotace na vznik dalších",
+      "summary": "V Česku funguje na padesát center duševního zdraví, která poskytují zdravotní i sociální péči lidem se závažným duševním onemocněním, například se schizofrenií či bipolární poruchou. První takové zařízení vzniklo před deseti lety v pražských Bohnicích. Týmy složené z odborníků z různých oborů pomáhají klientům nejen se",
+      "link": "https://ct24.ceskatelevize.cz/clanek/domaci/centra-dusevniho-zdravi-pomahaji-dekadu-resort-vyhlasil-dotace-na-vznik-dalsich-380236",
+      "source": "ČT24",
+      "category": "Česko a svět",
+      "published": "2026-12-06T16:00:00+00:00",
+      "score": 11.95379032701389
+    },
+    {
+      "image": null,
+      "title": "5 big things we're watching in the stock market in the week ahead",
+      "summary": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-06T16:09:14+00:00",
+      "score": 24.99226254923611
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 195
+}
