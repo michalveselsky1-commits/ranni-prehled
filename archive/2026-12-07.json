@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T21:33:09.317994+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/7a778226dd4a0/large.jpg",
+      "title": "Gallery: Fangamer's Christmas Decs Are Guaranteed To Spread Some Indie Festive Cheer",
+      "summary": "Mina the Ho-ho-hollower. We love a bit of gaming merch here at Nintendo Life. Our shelves are positively packed with figures, boxes, and other paraphernalia to showcase our passions, and now, thanks to the good folk over at Fangamer, our Christmas trees are suitably bedecked with gaming too. The publisher has recently ",
+      "link": "https://www.nintendolife.com/news/2026/12/gallery-fangamers-christmas-decs-are-guaranteed-to-spread-some-indie-festive-cheer",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-07T19:00:00+00:00",
+      "score": 31.611852917083333
+    },
+    {
+      "image": null,
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instr",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-07T18:26:12+00:00",
+      "score": 25.47101958375
+    },
+    {
+      "image": null,
+      "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+      "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
+      "link": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-07T19:53:26+00:00",
+      "score": 20.83449180597222
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35c3/live/f12802f0-f276-11f1-99b6-a35a62fa4264.jpg",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-07T20:26:16+00:00",
+      "score": 11.971297361527778
+    },
+    {
+      "image": "https://images.nintendolife.com/9be87f4bd3983/large.jpg",
+      "title": "Nintendo Discounts Another Switch 2 Bundle Just In Time For Christmas (US)",
+      "summary": "Select games have also been discounted. Nintendo has announced that it is discounting another Switch 2 console bundle in the US ahead of Christmas. This time, you can save $30 on the Nintendo Switch 2 + Nintendo Switch Sports Resort bundle, with retailers selling it for $499.99 . With a suggested retail price of $529.9",
+      "link": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-07T14:30:00+00:00",
+      "score": 30.486852917083333
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 183
+}
