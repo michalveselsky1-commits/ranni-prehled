@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T20:20:54.679113+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+      "summary": "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all down to a bit of fog. Read more",
+      "link": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+      "source": "Eurogamer",
+      "category": "Gaming",
+      "published": "2026-12-08T13:04:40+00:00",
+      "score": 38.43231395048611
+    },
+    {
+      "image": null,
+      "title": "A data center trade group set new standards for companies",
+      "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and oth",
+      "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-08T18:46:52+00:00",
+      "score": 25.858147283819445
+    },
+    {
+      "image": null,
+      "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+      "summary": "Traders expect the Fed to raise rates this week, but with a stock market on edge and AI capex growth set to slow, some market experts expect a bond rally.",
+      "link": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-08T16:27:27+00:00",
+      "score": 24.27724450604167
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-08T19:15:56+00:00",
+      "score": 11.979258394930556
+    },
+    {
+      "image": "https://images.nintendolife.com/8af067928b649/large.jpg",
+      "title": "Review: Hela: Of Mice & Magic (Switch 2) - An Admirable Open World, But Fiddly & Tedious",
+      "summary": "Not a hella lot to get excited about. Scale is something that video games have long been obsessed with, in terms of the size of their open worlds and the voluminousness of their content, but it does seem an underutilised concept when it comes to the main character being either very big or very small. Ant-Man, with his ",
+      "link": "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-08T15:00:00+00:00",
+      "score": 26.912869506041666
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 191
+}
