@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T23:08:10.529058+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+      "summary": "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all down to a bit of fog. Read more",
+      "link": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+      "source": "Eurogamer",
+      "category": "Gaming",
+      "published": "2026-12-08T13:04:40+00:00",
+      "score": 31.735379926527777
+    },
+    {
+      "image": null,
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+      "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-12-09T19:11:23+00:00",
+      "score": 25.26336603763889
+    },
+    {
+      "image": null,
+      "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+      "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
+      "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-09T14:24:02+00:00",
+      "score": 19.066074370972224
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-09T21:41:34+00:00",
+      "score": 11.889129926527778
+    },
+    {
+      "image": "https://images.nintendolife.com/92e2dbe984b43/large.jpg",
+      "title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
+      "summary": "Update: Screenshots past Chapter 1 are blocked. With mere days to go before Professor Layton and The New World of Steam finally arrives on Switch and Switch 2, Level-5 has shared its updated guidelines on what we all are and are not allowed to talk about once the game goes live. By the looks of it, you won't be able to",
+      "link": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-09T18:45:00+00:00",
+      "score": 31.15343548208333
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 201
+}
