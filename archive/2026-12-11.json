@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T00:46:49.105703+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/ffd8c784c6fec/large.jpg",
+      "title": "Here Are All The Games Coming To The eShop This Week (10th December)",
+      "summary": "The last bit of steam. It's time for North America's Nintendo Download update and our Switch eShop round-up for December 10th . The end of the year is fast approaching, and if you're like us, you're probably heading back to Pokémon Pokopia for Part 2 of the Expansion Pass , Dazzling Decorations. Also on deck this week,",
+      "link": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-10th-december",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-10T16:30:00+00:00",
+      "score": 38.179923215069444
+    },
+    {
+      "image": null,
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, a",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-10T21:28:16+00:00",
+      "score": 25.422700992847222
+    },
+    {
+      "image": null,
+      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "summary": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
+      "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-10T20:59:16+00:00",
+      "score": 28.30186765951389
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-10T23:23:00+00:00",
+      "score": 11.900756548402779
+    },
+    {
+      "image": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+      "summary": "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all down to a bit of fog. Read more",
+      "link": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+      "source": "Eurogamer",
+      "category": "Gaming",
+      "published": "2026-12-08T13:04:40+00:00",
+      "score": 28.0
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 199
+}
