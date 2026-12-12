@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at": "2026-12-12T01:12:54.934878+01:00",
+  "updated_at": "2026-12-12T23:56:56.484385+01:00",
   "timezone": "Europe/Prague",
   "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
   "articles": [
@@ -12,49 +12,49 @@
       "source": "Eurogamer",
       "category": "Gaming",
       "published": "2026-12-11T02:56:10+00:00",
-      "score": 34.68021285569444
+      "score": 28.996771917708337
     },
     {
       "image": null,
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The re",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
       "category": "Technologie",
-      "published": "2026-12-11T19:00:00+00:00",
-      "score": 24.696185077916667
+      "published": "2026-12-12T18:00:00+00:00",
+      "score": 24.762744139930554
     },
     {
       "image": null,
-      "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
-      "summary": "The multi-year run for growth stocks has ended in 2026. Is value investing back in a way that should stick with investors?",
-      "link": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+      "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
       "source": "CNBC",
       "category": "Investice",
-      "published": "2026-12-11T19:21:19+00:00",
-      "score": 23.785004522361113
+      "published": "2026-12-12T16:00:01+00:00",
+      "score": 27.262813584375
     },
     {
-      "image": "https://fs2-ct24.ceskatelevize.cz/image/OTg4MDVlOGY2NDdkODFkMzhQeYopey70ly_YEPAdZgeG8GlcGzzOlV5fTO4GDd4G2NbKKjY3LQ-zwdakEX32a2rwVQtqjA76wexHh3t-JbEb8i2RAaR5adNhYZoUasyhrbQx7nQ48faslwlSqVzt_ubyOqqyfsdmiCuUhqjARm5pdYeBRBB7eFviHjARsNBd.jpg?width=360",
-      "title": "Ve věku 117 let zemřela Britka považovaná za nejstaršího člověka na světě",
-      "summary": "V Británii zemřela ve věku 117 let Ethel Caterhamová, která byla považována za nejstaršího žijícího člověka na světě. Informovala o tom agentura AFP s odkazem na specializovanou databázi LongeviQuest. Za svou dlouhověkost podle svých slov vděčila střídmosti a pozitivnímu přístupu k životu, píše deník The Guardian. Nejs",
-      "link": "https://ct24.ceskatelevize.cz/clanek/svet/ve-veku-117-let-zemrela-britka-povazovana-za-nejstarsiho-cloveka-na-svete-380412",
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/MTY2NDY5ZGU3MmEyYmU0MjImSeZD6KrUN5ZpSDFTCVakfnL5M5vGRlDnx8raN8kTqDypBwNdoMxLBDtWmD9rsdO2-b_YauZ4kk4P4N6reF8MM6mckv5pEMyta0AtROsUDja0FQwos8t6LVcXHX787zsjUGqkD9xzJMM6P4jahyrSFyJoXeNWNLFQCD6FwdHT.jpg?width=360",
+      "title": "Ve StarDance zvítězil Dyk, ve finále porazil herecké kolegy Pšeničku a Tomášovou",
+      "summary": "Letošní řadu taneční soutěže StarDance vyhráli herec a zpěvák Vojtěch Dyk s rakouskou tanečnicí Catharinou Málek. V sobotním přímém finálovém přenosu ČT porazili herce Tomase Seana Pšeničku s tanečnicí Natálií Otáhalovou. Na třetím místě skončili herečka a zpěvačka Luciana Tomášová s Robinem Ondráčkem. Dyka před soutěž",
+      "link": "https://ct24.ceskatelevize.cz/clanek/domaci/ve-stardance-zvitezil-dyk-ve-finale-porazil-herecke-kolegy-psenicku-a-tomasovou-380432",
       "source": "ČT24",
       "category": "Česko a svět",
-      "published": "2026-12-11T22:38:07+00:00",
-      "score": 11.605004522361112
+      "published": "2026-12-12T22:41:47+00:00",
+      "score": 11.936841362152778
     },
     {
-      "image": "https://assetsio.gnwcdn.com/jun-exodus.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "title": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
-      "summary": "The Mass Effect -like sci-fi role-playing game Exodus, made by a team of former BioWare veterans, has just received a playable demo. It's available on all platforms that Exodus is coming to - PC (Steam, Epic Games Store), PlayStation 5, and Xbox Series S/X. Read more",
-      "link": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
-      "source": "Eurogamer",
+      "image": "https://images.nintendolife.com/823504359de4a/large.jpg",
+      "title": "Talking Point: What Are You Playing This Weekend? (12th December)",
+      "summary": "Rapturous. Welcome folks, to another edition of Box Art Br The Weekend! Gosh, it's been a busy one, huh? The Game Awards happened, and Nintendo scooped up a few prizes , while a whole bunch of announcements were made. We won't go through all of them here, but the highlight was the release date, collector's edition, and",
+      "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
+      "source": "Nintendo Life",
       "category": "Gaming",
-      "published": "2026-12-11T02:08:30+00:00",
-      "score": 30.481601744583333
+      "published": "2026-12-12T10:00:00+00:00",
+      "score": 24.762744139930554
     }
   ],
   "source_count": 9,
-  "feed_items": 203
+  "feed_items": 202
 }
