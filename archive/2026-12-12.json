@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T01:12:54.934878+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://assetsio.gnwcdn.com/Spyro-realm-beyond-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "Spyro: A Realm Beyond is an open world sequel, launches April 2027, includes 'chonky Spyro' skin for anyone that pre-orders",
+      "summary": "We finally have a release date for Spyro: A Realm Beyond. The new game - which is being developed by Toys For Bob, the studio behind the well-received Spyro Reignited Trilogy - will launch on Xbox Series X/S, PS5, PC, and Nintendo Switch 2 , on 2nd April April, 2027. Spyro's former voice actor, Tom Kenny, returns to re",
+      "link": "https://www.eurogamer.net/spyro-realm-reborn-reveal-game-awards-release-date",
+      "source": "Eurogamer",
+      "category": "Gaming",
+      "published": "2026-12-11T02:56:10+00:00",
+      "score": 34.68021285569444
+    },
+    {
+      "image": null,
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The re",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-11T19:00:00+00:00",
+      "score": 24.696185077916667
+    },
+    {
+      "image": null,
+      "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+      "summary": "The multi-year run for growth stocks has ended in 2026. Is value investing back in a way that should stick with investors?",
+      "link": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-11T19:21:19+00:00",
+      "score": 23.785004522361113
+    },
+    {
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/OTg4MDVlOGY2NDdkODFkMzhQeYopey70ly_YEPAdZgeG8GlcGzzOlV5fTO4GDd4G2NbKKjY3LQ-zwdakEX32a2rwVQtqjA76wexHh3t-JbEb8i2RAaR5adNhYZoUasyhrbQx7nQ48faslwlSqVzt_ubyOqqyfsdmiCuUhqjARm5pdYeBRBB7eFviHjARsNBd.jpg?width=360",
+      "title": "Ve věku 117 let zemřela Britka považovaná za nejstaršího člověka na světě",
+      "summary": "V Británii zemřela ve věku 117 let Ethel Caterhamová, která byla považována za nejstaršího žijícího člověka na světě. Informovala o tom agentura AFP s odkazem na specializovanou databázi LongeviQuest. Za svou dlouhověkost podle svých slov vděčila střídmosti a pozitivnímu přístupu k životu, píše deník The Guardian. Nejs",
+      "link": "https://ct24.ceskatelevize.cz/clanek/svet/ve-veku-117-let-zemrela-britka-povazovana-za-nejstarsiho-cloveka-na-svete-380412",
+      "source": "ČT24",
+      "category": "Česko a svět",
+      "published": "2026-12-11T22:38:07+00:00",
+      "score": 11.605004522361112
+    },
+    {
+      "image": "https://assetsio.gnwcdn.com/jun-exodus.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
+      "summary": "The Mass Effect -like sci-fi role-playing game Exodus, made by a team of former BioWare veterans, has just received a playable demo. It's available on all platforms that Exodus is coming to - PC (Steam, Epic Games Store), PlayStation 5, and Xbox Series S/X. Read more",
+      "link": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
+      "source": "Eurogamer",
+      "category": "Gaming",
+      "published": "2026-12-11T02:08:30+00:00",
+      "score": 30.481601744583333
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 203
+}
