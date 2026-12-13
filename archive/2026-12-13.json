@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13T21:19:09.216913+01:00",
+  "updated_at": "2026-12-13T23:39:15.721789+01:00",
   "timezone": "Europe/Prague",
   "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
   "articles": [
@@ -22,7 +22,7 @@
       "source": "TechCrunch",
       "category": "Technologie",
       "published": "2026-12-13T19:33:17+00:00",
-      "score": 21.80887382548611
+      "score": 21.225088764652778
     },
     {
       "image": null,
@@ -32,17 +32,17 @@
       "source": "CNBC",
       "category": "Investice",
       "published": "2026-12-13T13:37:55+00:00",
-      "score": 23.328179381041664
+      "score": 22.744394320208333
     },
     {
-      "image": "https://fs2-ct24.ceskatelevize.cz/image/YTA3ZDYwMjZmNTQ3MGM1MiBPUva0XUxeWSNTiws6Z8MJ0evrNfDd9LdY-scV-y9P9BnYJHvPcBtpafjXfgY9bjpHGhb52Vtv5sCikfGxRDKMFbV65WQ4U8LMgdupXkkx8XXpy6LwrdbqPu1i2DSsXuELOXqAgZ0hVasNqkjT6Vt22aUZO9_gQd1OAANXiS-0.jpg?width=360",
-      "title": "Podvodné e-shopy zneužívají nákupy vánočních dárků, pomáhá jim i AI",
-      "summary": "Policie, banky i úřady varují před podvody, kterým mohou být vystaveni zákazníci při nákupu vánočních dárků. Počet nebezpečných e-shopů před svátky výrazně roste. Jen Česká obchodní inspekce letos zachytila přes pět set falešných internetových obchodů. Kybernetickým podvodníkům pomáhají i nástroje umělé inteligence.",
-      "link": "https://ct24.ceskatelevize.cz/clanek/domaci/podvodne-e-shopy-zneuzivaji-nakupy-vanocnich-darku-pomaha-jim-i-ai-380442",
-      "source": "ČT24",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "Česko a svět",
-      "published": "2026-12-13T19:33:30+00:00",
-      "score": 11.809776603263888
+      "published": "2026-12-13T20:59:41+00:00",
+      "score": 11.585088764652777
     },
     {
       "image": "https://images.nintendolife.com/4916a603b2e8c/large.jpg",
@@ -52,9 +52,9 @@
       "source": "Nintendo Life",
       "category": "Gaming",
       "published": "2026-12-13T01:05:00+00:00",
-      "score": 27.19102660326389
+      "score": 26.607241542430558
     }
   ],
   "source_count": 9,
-  "feed_items": 194
+  "feed_items": 193
 }
