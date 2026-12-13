@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T21:19:09.216913+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://assetsio.gnwcdn.com/Spyro-realm-beyond-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "Spyro: A Realm Beyond is an open world sequel, launches April 2027, includes 'chonky Spyro' skin for anyone that pre-orders",
+      "summary": "We finally have a release date for Spyro: A Realm Beyond. The new game - which is being developed by Toys For Bob, the studio behind the well-received Spyro Reignited Trilogy - will launch on Xbox Series X/S, PS5, PC, and Nintendo Switch 2 , on 2nd April April, 2027. Spyro's former voice actor, Tom Kenny, returns to re",
+      "link": "https://www.eurogamer.net/spyro-realm-reborn-reveal-game-awards-release-date",
+      "source": "Eurogamer",
+      "category": "Gaming",
+      "published": "2026-12-11T02:56:10+00:00",
+      "score": 28.0
+    },
+    {
+      "image": null,
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-12-13T19:33:17+00:00",
+      "score": 21.80887382548611
+    },
+    {
+      "image": null,
+      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+      "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
+      "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-13T13:37:55+00:00",
+      "score": 23.328179381041664
+    },
+    {
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/YTA3ZDYwMjZmNTQ3MGM1MiBPUva0XUxeWSNTiws6Z8MJ0evrNfDd9LdY-scV-y9P9BnYJHvPcBtpafjXfgY9bjpHGhb52Vtv5sCikfGxRDKMFbV65WQ4U8LMgdupXkkx8XXpy6LwrdbqPu1i2DSsXuELOXqAgZ0hVasNqkjT6Vt22aUZO9_gQd1OAANXiS-0.jpg?width=360",
+      "title": "Podvodné e-shopy zneužívají nákupy vánočních dárků, pomáhá jim i AI",
+      "summary": "Policie, banky i úřady varují před podvody, kterým mohou být vystaveni zákazníci při nákupu vánočních dárků. Počet nebezpečných e-shopů před svátky výrazně roste. Jen Česká obchodní inspekce letos zachytila přes pět set falešných internetových obchodů. Kybernetickým podvodníkům pomáhají i nástroje umělé inteligence.",
+      "link": "https://ct24.ceskatelevize.cz/clanek/domaci/podvodne-e-shopy-zneuzivaji-nakupy-vanocnich-darku-pomaha-jim-i-ai-380442",
+      "source": "ČT24",
+      "category": "Česko a svět",
+      "published": "2026-12-13T19:33:30+00:00",
+      "score": 11.809776603263888
+    },
+    {
+      "image": "https://images.nintendolife.com/4916a603b2e8c/large.jpg",
+      "title": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
+      "summary": "Official support page confirms. There was hope Spyro: A Realm Beyond might be a proper physical release for Switch 2 following the initial reveal of the box art , but it seems this is not the case. According to Activision's official support page for the new Spyro game, the physical edition available on Nintendo's platf",
+      "link": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-13T01:05:00+00:00",
+      "score": 27.19102660326389
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 194
+}
