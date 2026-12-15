@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T04:15:41.946827+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/3284c79ebeed8/large.jpg",
+      "title": "PSA: You Can Now Turn Off The Border Graphic In Switch Online's SNES App",
+      "summary": "Here's how to do it. Last month, Nintendo released an update for the Switch Online GameCube app, allowing users to turn off the border graphic from the settings menu. Read the full article on nintendolife.com",
+      "link": "https://www.nintendolife.com/news/2026/12/psa-you-can-now-turn-off-the-border-graphic-in-switch-onlines-snes-app",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-15T02:30:00+00:00",
+      "score": 31.80958702590278
+    },
+    {
+      "image": null,
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-14T19:00:00+00:00",
+      "score": 23.93458702590278
+    },
+    {
+      "image": null,
+      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+      "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+      "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-14T21:18:33+00:00",
+      "score": 19.511878692569447
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f52/live/5c6293a0-f812-11f1-8073-15395a926516.jpg",
+      "title": "First major redesign of Euro banknotes revealed",
+      "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+      "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-15T02:21:05+00:00",
+      "score": 11.772434248125
+    },
+    {
+      "image": "https://images.nintendolife.com/403982406ba9d/large.jpg",
+      "title": "Nintendo Expands Switch Online's SNES Library With Three More Titles",
+      "summary": "December game updates have arrived. Nintendo has this week released a new update for the Switch Online 'Nintendo Classics' service, adding three more titles to the Super Nintendo library. The titles now live for Switch Online members include Dragon View , Mr. Nutz and the Japanese title, Umihara Kawase . Here are the o",
+      "link": "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-15T01:15:00+00:00",
+      "score": 31.49708702590278
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 188
+}
