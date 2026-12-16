@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T03:49:58.541910+01:00",
+  "updated_at": "2026-12-16T18:48:37.434100+01:00",
   "timezone": "Europe/Prague",
   "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
   "articles": [
@@ -12,49 +12,49 @@
       "source": "Eurogamer",
       "category": "Gaming",
       "published": "2026-12-15T11:07:40+00:00",
-      "score": 36.07371236736111
+      "score": 32.32934485416666
     },
     {
       "image": null,
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
       "source": "TechCrunch",
       "category": "Technologie",
-      "published": "2026-12-15T23:35:00+00:00",
-      "score": 25.187601256249998
+      "published": "2026-12-16T17:39:53+00:00",
+      "score": 25.963580965277778
     },
     {
       "image": null,
-      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-      "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
-      "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
+      "link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
       "source": "CNBC",
       "category": "Investice",
-      "published": "2026-12-15T22:12:47+00:00",
-      "score": 27.845031811805555
+      "published": "2026-12-16T10:12:03+00:00",
+      "score": 31.097608743055556
     },
     {
-      "image": "https://fs2-ct24.ceskatelevize.cz/image/YzliY2NiN2U5NDI2ZDFhMg4OPMJvhUl1knSKBnKxF-e4aroWzlUG5FmvQkVCTqfEWPq5v0jVciXs3sJ531oc3oTQpGmsboiHCLkcEixIwr4sspR8RJ7bZnrjeEsa31Bjs_eInCQSTWuYP94IihvMuiRHDhXvqL_o6eBMKZtYNsEXNhxMdH2404GpU7ny43dS.JPG?width=360",
-      "title": "Kuba oznámila, že propustí přes 700 vězňů",
-      "summary": "Kubánské vedení v úterý oznámilo, že jako součást oslav Vánoc propustí na 700 vězňů. Není jasné, zda mezi nimi budou i někteří ze stovek politických vězňů držených za mřížemi v této komunistické zemi.",
-      "link": "https://ct24.ceskatelevize.cz/clanek/svet/kuba-oznamila-ze-propusti-pres-700-veznu-380518",
-      "source": "ČT24",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "Česko a svět",
-      "published": "2026-12-16T02:47:05+00:00",
-      "score": 11.987948478472223
+      "published": "2026-12-16T17:46:06+00:00",
+      "score": 11.989483743055555
     },
     {
-      "image": "https://images.nintendolife.com/4d0b86f911081/large.jpg",
-      "title": "Review: Professor Layton And The New World Of Steam (Switch 2) - A Solid Return For The Detective Duo, Despite Level-5",
-      "summary": "A true gentleman says 'down with AI'. I burst into tears when I heard the iconic main theme when booting up Professor Layton and The New World of Steam for the first time. I cried again when I finished it and watched those 'hand-drawn' images of Layton, Luke and friends over the credits, as seen in every mainline game.",
-      "link": "https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam",
-      "source": "Nintendo Life",
+      "image": "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better",
+      "summary": "Until Dawn 2, the sequel to 2015's Until Dawn, is only going to run at 30fps, it seems - on both PlayStation 5 and PS5 Pro . The game's PlayStation Store page confirmed it does not offer graphic mode options on either console. Read more",
+      "link": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
+      "source": "Eurogamer",
       "category": "Gaming",
-      "published": "2026-12-15T12:00:00+00:00",
-      "score": 28.291767922916666
+      "published": "2026-12-16T11:23:40+00:00",
+      "score": 30.396011520833333
     }
   ],
   "source_count": 9,
-  "feed_items": 199
+  "feed_items": 205
 }
