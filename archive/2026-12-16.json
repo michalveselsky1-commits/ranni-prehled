@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T03:49:58.541910+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - the ",
+      "link": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source": "Eurogamer",
+      "category": "Gaming",
+      "published": "2026-12-15T11:07:40+00:00",
+      "score": 36.07371236736111
+    },
+    {
+      "image": null,
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-12-15T23:35:00+00:00",
+      "score": 25.187601256249998
+    },
+    {
+      "image": null,
+      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+      "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
+      "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-15T22:12:47+00:00",
+      "score": 27.845031811805555
+    },
+    {
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/YzliY2NiN2U5NDI2ZDFhMg4OPMJvhUl1knSKBnKxF-e4aroWzlUG5FmvQkVCTqfEWPq5v0jVciXs3sJ531oc3oTQpGmsboiHCLkcEixIwr4sspR8RJ7bZnrjeEsa31Bjs_eInCQSTWuYP94IihvMuiRHDhXvqL_o6eBMKZtYNsEXNhxMdH2404GpU7ny43dS.JPG?width=360",
+      "title": "Kuba oznámila, že propustí přes 700 vězňů",
+      "summary": "Kubánské vedení v úterý oznámilo, že jako součást oslav Vánoc propustí na 700 vězňů. Není jasné, zda mezi nimi budou i někteří ze stovek politických vězňů držených za mřížemi v této komunistické zemi.",
+      "link": "https://ct24.ceskatelevize.cz/clanek/svet/kuba-oznamila-ze-propusti-pres-700-veznu-380518",
+      "source": "ČT24",
+      "category": "Česko a svět",
+      "published": "2026-12-16T02:47:05+00:00",
+      "score": 11.987948478472223
+    },
+    {
+      "image": "https://images.nintendolife.com/4d0b86f911081/large.jpg",
+      "title": "Review: Professor Layton And The New World Of Steam (Switch 2) - A Solid Return For The Detective Duo, Despite Level-5",
+      "summary": "A true gentleman says 'down with AI'. I burst into tears when I heard the iconic main theme when booting up Professor Layton and The New World of Steam for the first time. I cried again when I finished it and watched those 'hand-drawn' images of Layton, Luke and friends over the credits, as seen in every mainline game.",
+      "link": "https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-15T12:00:00+00:00",
+      "score": 28.291767922916666
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 199
+}
