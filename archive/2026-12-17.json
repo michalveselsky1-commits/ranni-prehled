@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T14:59:55.829464+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/3e61520fcef36/large.jpg",
+      "title": "Your Switch 'Year In Review' For 2026 Will Arrive Next Month",
+      "summary": "\"Ready to relive your gaming year?\". If you're eager to see the amount of time you've played your Switch 1 & 2 this year, Nintendo has now shared an update. Read the full article on nintendolife.com",
+      "link": "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-17T05:45:00+00:00",
+      "score": 29.937789620555556
+    },
+    {
+      "image": null,
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-12-17T00:21:58+00:00",
+      "score": 22.591817398333333
+    },
+    {
+      "image": null,
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-17T13:56:54+00:00",
+      "score": 15.987372953888888
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ace/live/2a1d1b00-fa0f-11f1-9bd3-41cc38a77406.jpg",
+      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+      "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-17T12:55:51+00:00",
+      "score": 11.732997953888889
+    },
+    {
+      "image": "https://images.nintendolife.com/53c2bb6e7e88c/large.jpg",
+      "title": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes",
+      "summary": "Includes some handy fixes. Following the release of the Switch 2 Edition of Pikmin 4 last month, Nintendo has now released a new game update for the title. This bumps it up to Version 2.0.1 . While it's not a big update, it does include a handful of fixes. This includes resolving one issue on Switch 2 when travelling t",
+      "link": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-17T01:15:00+00:00",
+      "score": 28.812789620555556
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 202
+}
