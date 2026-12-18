@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T14:40:14.079223+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/e10e6f26a6f9b/large.jpg",
+      "title": "Dispatch Is Going Fully Uncensored On Switch 1 & 2 In An Upcoming Update",
+      "summary": "You Can See Everything (soon). Well, here's something that we weren't expecting! Dispatch developer AdHoc Studio has released a statement via its Discord channel (thanks, @Wario64 ), confirming that a fully uncensored version of the game will arrive on Switch 1 and 2 next year. According to the post, Nintendo reached o",
+      "link": "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-18T10:15:00+00:00",
+      "score": 31.14485560951389
+    },
+    {
+      "image": null,
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-12-17T18:09:35+00:00",
+      "score": 25.122286165069447
+    },
+    {
+      "image": null,
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
+      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-18T12:41:17+00:00",
+      "score": 24.754369498402777
+    },
+    {
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/MGY2YWVkN2U5ZGM0MDQyMtVHZ338sBBeVI4I94yEOYfYKRmRNGidlJyptVFSzaYd6BHFuewsV7dyTLbCEPXzmkAktO6fWnCgTZILlzlz526l-ZryuU01yiMwclxQBBCnDZuYTmhJjUcu7RAjgPrlGAL8suH9tl9wkc4hmRgCi4M0fRlDM5_q_uz4EiuA3y6T.JPG?width=360",
+      "title": "Obrazem: Projevy i zahraniční návštěvy. Život Václava Havla ve fotografiích",
+      "summary": "Česko si v pátek připomíná patnácté výročí úmrtí prezidenta, disidenta a dramatika Václava Havla. Bojovník za lidská práva a někdejší vězeň totalitního režimu zemřel 18. prosince 2011 ve věku 75 let. Zatímco ve světě Havla většinou obdivují, názory na jeho působení v české politice se různí. Jeho odkaz nicméně zůstává ",
+      "link": "https://ct24.ceskatelevize.cz/clanek/domaci/obrazem-projevy-i-zahranicni-navstevy-zivot-vaclava-havla-ve-fotografiich-380590",
+      "source": "ČT24",
+      "category": "Česko a svět",
+      "published": "2026-12-18T13:30:00+00:00",
+      "score": 11.95735560951389
+    },
+    {
+      "image": "https://images.nintendolife.com/517c7c77a0e29/large.jpg",
+      "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
+      "summary": "\"Earlier key art was used as a placeholder\". Yesterday, Capcom's website confirmed Mega Man: Dual Override would be a Game-Key Card release for the Switch 2. Read the full article on nintendolife.com",
+      "link": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-18T02:00:00+00:00",
+      "score": 29.08235560951389
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 195
+}
