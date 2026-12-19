@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T13:58:06.125178+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/9246d6fc44604/large.jpg",
+      "title": "Guide: Best Nintendo Switch 1 & 2 Party Games",
+      "summary": "Maximum fun, minimum fuss. Since the festive season is here and we're sure many of you are preparing to party with friends and family, we've updated our Best Switch 1 & Party Games list with a few of the newer console's own games. Handy if you're getting the Switch 2 for Christmas. Enjoy! So, you're having a party, pos",
+      "link": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-19T12:00:00+00:00",
+      "score": 31.75790797375
+    },
+    {
+      "image": null,
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important de",
+      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-18T23:47:42+00:00",
+      "score": 22.706657973749998
+    },
+    {
+      "image": null,
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-18T22:13:40+00:00",
+      "score": 21.314852418194445
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-19T12:37:58+00:00",
+      "score": 11.916102418194445
+    },
+    {
+      "image": "https://images.nintendolife.com/a4efd1a1c95a6/large.jpg",
+      "title": "Talking Point: What Are You Playing This Weekend? (19th December)",
+      "summary": "The Queen's Peach. It's the last weekend before Christmas — where does the time go? It was a slightly quieter week after all the Game Award shenanigans last time, but there was still some excitement. Nintendo announced a Metroid Ravenous Direct for next month and a Zelda movie one for next week, the Nintendo Today! app",
+      "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-19T10:00:00+00:00",
+      "score": 27.25790797375
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 200
+}
