@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T14:04:31.593835+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/3be3cf9267279/large.jpg",
+      "title": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
+      "summary": "Releasing next March. Last week, Nintendo and FromSoftware unveiled a \"limited edition\" Switch 2 console, which will release alongside The Duskbloods on 18th March 2027 . If you haven't already seen it, here's a closer look. It comes with the following items and is priced at $519.99 USD (or your regional equivalent), w",
+      "link": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-20T08:00:00+00:00",
+      "score": 26.73113931701389
+    },
+    {
+      "image": null,
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to ",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-20T11:59:15+00:00",
+      "score": 25.728014317013887
+    },
+    {
+      "image": null,
+      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+      "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-20T12:45:45+00:00",
+      "score": 24.92176431701389
+    },
+    {
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/MzZiNmVkMWUyNjcwM2JmZMDB7qUrHTF3nznQZS1Zrq-7feqC7IdO-tH32Mhw8swotA_KsC8f5tDX4tnF5kWQpeoWk4PS71gntADvmEN6iwVf8ilHgJhhxoS865rRiI0ZIfH9i1tNXAt5HP8Wfedw3roE5D3pw2MCWcVlWBC7ZthwyWoBgLw-F-Q1dvAE8XKf.JPG?width=360",
+      "title": "„Slyším těch pár uštěkaných kritiků.“ Vance vypískali na konzervativní konferenci",
+      "summary": "Amerického viceprezidenta JD Vance opakovaně vypískali a přerušovali účastníci konzervativní konference AmericaFest, kde Vance v projevu představoval politickou vizi pro Republikánskou stranu. Podle CNN projevy namířené proti Vanceovi podnítil krajně pravicový influencer Nick Fuentes, který své příznivce před akcí k na",
+      "link": "https://ct24.ceskatelevize.cz/clanek/svet/slysim-tech-par-ustekanych-kritiku-vance-vypiskali-na-konzervativni-konferenci-380630",
+      "source": "ČT24",
+      "category": "Česko a svět",
+      "published": "2026-12-20T12:44:51+00:00",
+      "score": 11.918014317013888
+    },
+    {
+      "image": "https://images.nintendolife.com/4732d7102754c/large.jpg",
+      "title": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter",
+      "summary": "Tagah is free to download until 27th December. Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 . This will include the arrival of the character Tagah, who breaks free after 5,000 years. He will be \"free to download and keep\" between the 21",
+      "link": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-20T06:55:00+00:00",
+      "score": 26.460305983680556
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 192
+}
