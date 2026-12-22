@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T15:49:30.131329+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://assetsio.gnwcdn.com/gta6-all-unique-weapons-locations-00.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+      "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more",
+      "link": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
+      "source": "Eurogamer",
+      "category": "Gaming",
+      "published": "2026-12-22T09:55:40+00:00",
+      "score": 30.775685324375
+    },
+    {
+      "image": null,
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-22T13:27:18+00:00",
+      "score": 25.657490879930556
+    },
+    {
+      "image": null,
+      "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+      "summary": "Semis are getting rocked after the House on Monday passed a package of AI export bills.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-22T14:06:24+00:00",
+      "score": 24.820407546597224
+    },
+    {
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/OWQ5YzkxZjUyMjY3MzljZhKo5p5ZI6TkKs5fpaQPE6HRkK4ph-TH8hp8WiTe1fDyWno2xbusEAwdj4FdPlx3DtPHjeLBz8kD6cNCNomonSg5ZgR6kq-J2X_nqxpLzxPD110apvuv_pQUqyx4k4N1EvT9eIFkMNkqV5X5nVido1uKaK0esdv_sQFgXmfximq8.JPG?width=360",
+      "title": "Turisté podceňují přípravu. Horská služba měla v prosinci přes tři sta zásahů",
+      "summary": "Od začátku zimní sezony, tedy od 1. prosince, vyjela horská služba napříč Českem k 343 případům. Několik pátracích akcí nebo vyprošťování ze sněhu. ČT to sdělil její mluvčí Marek Fryš, podle kterého turisté často podceňují vybavení nebo plánování. Většinou se ale jedná o souhru více faktorů.",
+      "link": "https://ct24.ceskatelevize.cz/clanek/domaci/turiste-podcenuji-pripravu-horska-sluzba-mela-v-prosinci-pres-tri-sta-zasahu-380694",
+      "source": "ČT24",
+      "category": "Česko a svět",
+      "published": "2026-12-22T14:46:36+00:00",
+      "score": 11.987907546597222
+    },
+    {
+      "image": "https://assetsio.gnwcdn.com/forza-horizon-6-steam-headline-4.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+      "summary": "Xbox is bringing two of its biggest releases to PlayStation 5 in 2027, and many owners of Sony's console are clearly eager to buy them. Xbox's Fable, and Forza Horizon 6 , both ranked highly on a list of the most pre-ordered games for 2027 on PS5. Read more",
+      "link": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+      "source": "Eurogamer",
+      "category": "Gaming",
+      "published": "2026-12-21T11:45:00+00:00",
+      "score": 29.231240879930557
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 190
+}
