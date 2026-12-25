@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T15:33:09.590481+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/51971274f0395/large.jpg",
+      "title": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+      "summary": "Issue #43 - December 2026. Ho ho ho, welcome, one and all! Everyone here at Nintendo Life hopes you're having a wonderful day and spending the holiday with friends, family, and great video games. Read the full article on nintendolife.com",
+      "link": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-25T11:00:00+00:00",
+      "score": 27.111833994375
+    },
+    {
+      "image": null,
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-12-24T22:32:42+00:00",
+      "score": 21.998083994375
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Investice",
+      "published": "2026-12-24T15:28:06+00:00",
+      "score": 19.22891732770833
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-25T14:01:20+00:00",
+      "score": 11.867389549930556
+    },
+    {
+      "image": "https://images.nintendolife.com/d0d5f411c62a2/large.jpg",
+      "title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
+      "summary": "Rhythm Heaven Groove is back on top. Famitsu has published the latest boxed charts for Japan, and with Professor Layton and The New World of Steam sliding down the top ten, Rhythm Heaven Groove has returned to pole position. Not far behind, however, is Nintendo Switch Sports Resort which, much like the UK, will likely ",
+      "link": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-24T15:00:00+00:00",
+      "score": 26.111833994375
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 180
+}
