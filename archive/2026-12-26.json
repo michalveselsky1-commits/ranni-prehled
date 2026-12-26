@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T14:58:35.893155+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/96bd604289449/large.jpg",
+      "title": "Talking Point: What Are You Playing This Weekend? (26th December)",
+      "summary": "The boxiest of boxing days. Hello friends, hope you all had a pleasant, restful Christmas – however you celebrate! It's been a bit of a quiet one here, but Nintendo did surprise us with the first trailer for The Legend of Zelda movie. We broke down everything you might have missed , and if you haven't seen the official",
+      "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-26T10:00:00+00:00",
+      "score": 23.005840753125
+    },
+    {
+      "image": null,
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-12-25T23:25:29+00:00",
+      "score": 18.362021308680553
+    },
+    {
+      "image": null,
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+      "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-26T13:52:10+00:00",
+      "score": 15.973201864236112
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-26T13:05:14+00:00",
+      "score": 11.777646308680556
+    },
+    {
+      "image": "https://images.nintendolife.com/51971274f0395/large.jpg",
+      "title": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+      "summary": "Issue #43 - December 2026. Ho ho ho, welcome, one and all! Everyone here at Nintendo Life hopes you're having a wonderful day and spending the holiday with friends, family, and great video games. Read the full article on nintendolife.com",
+      "link": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-25T11:00:00+00:00",
+      "score": 21.255840753125
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 160
+}
