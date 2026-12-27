@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T15:15:35.857483+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/e283c9640eac4/large.jpg",
+      "title": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game",
+      "summary": "Midna the Hollower. In 2026, we celebrated Zelda 's 40th anniversary, and honestly, I expected Nintendo to make a bigger deal of it. Sure, we got a stand-alone Direct , the Ocarina of Time remake, the odd movie update and some neat merch, but let's not pretend that some virtual Nintendo Today cards are a worthy celebra",
+      "link": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-27T14:00:00+00:00",
+      "score": 27.935009897013888
+    },
+    {
+      "image": null,
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "published": "2026-12-26T21:30:32+00:00",
+      "score": 17.81223211923611
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Investice",
+      "published": "2026-12-24T15:28:06+00:00",
+      "score": 13.0
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-27T13:34:38+00:00",
+      "score": 11.829315452569444
+    },
+    {
+      "image": "https://images.nintendolife.com/60ca8c02e7ade/large.jpg",
+      "title": "Community: Which Switch 2 Games Are You Wishlisting For 2027?",
+      "summary": "Twenty-twenty-heaven. As 2026 draws to a close, it's time to look ahead to the coming year. We've got months' worth of last year's games still to enjoy, but 2027 isn't giving us much of a breather, with January including Danganronpa 2x2 , Terranigma , Witchbrook , and the return of Samus in Metroid Ravenous . Read the ",
+      "link": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-27T12:00:00+00:00",
+      "score": 27.435009897013888
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 141
+}
