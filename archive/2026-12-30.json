@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T15:54:09.075810+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/e4583f871037e/large.jpg",
+      "title": "Feature: 12 Nintendo Switch 2 Ports We'd Love To See In 2027",
+      "summary": "Spectator port. 2026 brought a good crop of totally fresh Switch 2 games, but it was also a bumper year for ports and remakes. Whether you picked up classics like Elden Ring , Resident Evil 4 , or Indiana Jones and the Great Circle for the first time on Nintendo's console, or double-dipped for some portable play, thing",
+      "link": "https://www.nintendolife.com/features/12-nintendo-switch-2-ports-wed-love-to-see-in-2027",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-30T13:00:00+00:00",
+      "score": 31.524369735416666
+    },
+    {
+      "image": null,
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen ",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-30T14:28:47+00:00",
+      "score": 25.89430029097222
+    },
+    {
+      "image": null,
+      "title": "Our top 10 things to watch in the stock market Wednesday",
+      "summary": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-30T14:17:33+00:00",
+      "score": 24.847494735416667
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg",
+      "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2026-12-30T14:43:28+00:00",
+      "score": 11.955480846527777
+    },
+    {
+      "image": "https://images.nintendolife.com/732f1de24428e/large.jpg",
+      "title": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes",
+      "summary": "A true gentleman always reads the patch notes. If you've been playing Professor Layton and The New World of Steam since its arrival earlier this month, you might be interested to know there's a new game update on the way. Level-5 mentions how \"due to differences in update schedules\", this update will arrive this week o",
+      "link": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2026-12-30T02:00:00+00:00",
+      "score": 28.774369735416666
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 171
+}
