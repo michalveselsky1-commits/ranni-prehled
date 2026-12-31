@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T16:06:16.070999+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://cdn.mos.cms.futurecdn.net/cX9d7gHsx6BYt22XpFqbMA-1920-80.png",
+      "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+      "summary": "There's no sugar-coating it, 2026 has been a tough one for PC gaming hardware and most especially PC gamers. But there have been some outstanding hardware releases over the past 12 months.",
+      "link": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-31T12:00:00+00:00",
+      "score": 19.22388395840278
+    },
+    {
+      "image": null,
+      "title": "2026: a year in art on The Verge",
+      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trum",
+      "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2026-12-31T13:00:00+00:00",
+      "score": 21.47388395840278
+    },
+    {
+      "image": null,
+      "title": "Our top 10 things to watch in the stock market Thursday",
+      "summary": "Stocks are pointing to a lower open, while oil and copper prices are spiking.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-31T14:07:36+00:00",
+      "score": 24.755550625069446
+    },
+    {
+      "image": "https://fs2-ct24.ceskatelevize.cz/image/NDZlYWVmOTdkMDg2MzE4MSCZWJ7qkebM65PPjmLFef0WWXCION_UCvI7nelj0FNcjMD11e1W6aiDK5hzr3f1siU0xvsiWqYZ0DCTWLsBgrBGc5BFFStD6njAvAmf-CB_wnSxcju33e9GacrzLXIwhF2wyygp3PvBte-6jCBEE4VJP6cpFxFXAI5b6EoIadzu.jpg?width=360",
+      "title": "Rok 2026 byl v hudbě úspěšný pro Ztraceného či Farnou",
+      "summary": "Hudebníci Marek Ztracený, Ewa Farna, skupina Jelen nebo rapper Calin patří k nejúspěšnějším tuzemským interpretům roku 2026. Vyplývá to z rádiových žebříčků, poslechovosti na streamovacích platformách a také návštěvnosti koncertů.",
+      "link": "https://ct24.ceskatelevize.cz/clanek/kultura/rok-2026-byl-v-hudbe-uspesny-pro-ztraceneho-ci-farnou-380869",
+      "source": "ČT24",
+      "category": "Česko a svět",
+      "published": "2026-12-31T15:00:00+00:00",
+      "score": 11.973883958402778
+    },
+    {
+      "image": null,
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-31T12:27:24+00:00",
+      "score": 24.338050625069442
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 149
+}
