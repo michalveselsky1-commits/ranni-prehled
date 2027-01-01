@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T16:38:14.555769+01:00",
+  "timezone": "Europe/Prague",
+  "method": "Automatický výběr z RSS; souhrny pocházejí ze zdrojových kanálů.",
+  "articles": [
+    {
+      "image": "https://images.nintendolife.com/bac5d92b55deb/large.jpg",
+      "title": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027",
+      "summary": "Ravenous. As we enter a whole new year, you may be thinking you've got time to catch your breath after a barnstorming 2026. Watch out, though, because 2027 is bringing out some big guns from the off. North America is getting its first official release of SNES classic Terranigma in just a fortnight, alongside a return o",
+      "link": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-january-and-february-2027",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2027-01-01T12:00:00+00:00",
+      "score": 31.090655849375
+    },
+    {
+      "image": null,
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restricti",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "category": "Technologie",
+      "published": "2027-01-01T13:00:00+00:00",
+      "score": 21.340655849375
+    },
+    {
+      "image": null,
+      "title": "Energy investing outlook for 2027: Four themes to watch",
+      "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+      "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "source": "CNBC",
+      "category": "Investice",
+      "published": "2026-12-31T17:02:05+00:00",
+      "score": 19.349336404930554
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d90/live/c634cef0-05f6-11f2-b462-6bbda1ac84cb.jpg",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Česko a svět",
+      "published": "2027-01-01T15:21:46+00:00",
+      "score": 11.931350293819444
+    },
+    {
+      "image": "https://images.nintendolife.com/cdc7e7cda5815/large.jpg",
+      "title": "Editorial: Happy 2027 From Team Nintendo Life",
+      "summary": "New year, new cheer. Welcome, one and all, to 2027AD! We're one year closer to flying cars and those little pizzas you hydrate up to full size. Congratulations! On this January 1st, as we look forward to another packed year of quality video games, Switch 2 emerges from its second holiday season after another tough year",
+      "link": "https://www.nintendolife.com/features/editorial-happy-2027-from-team-nintendo-life",
+      "source": "Nintendo Life",
+      "category": "Gaming",
+      "published": "2027-01-01T09:00:00+00:00",
+      "score": 30.340655849375
+    }
+  ],
+  "source_count": 9,
+  "feed_items": 175
+}
